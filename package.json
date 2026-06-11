@@ -1,0 +1,39 @@
+{
+  "name": "Trading_server",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "seed": "node scripts/seedStocks.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "buffer-from": "^1.1.2",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "express-async-errors": "^3.1.1",
+    "google-auth-library": "^10.6.2",
+    "http-status-codes": "^2.3.0",
+    "inline-css": "^4.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "jwks-rsa": "^4.0.1",
+    "mongoose": "^9.6.2",
+    "node-cron": "^4.2.1",
+    "node-rsa": "^1.1.1",
+    "nodemailer": "^8.0.7",
+    "otp-generator": "^4.0.1",
+    "socket.io": "^4.8.3",
+    "swagger-ui-express": "^5.0.1",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
